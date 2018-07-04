@@ -2,8 +2,8 @@ Para startar a aplicação é só executar na linha de comando, dentro da pasta,
 
 ***
 
-Ex.: C:/prosas-master>rake db:migrate
-     C:/prosas-master>rails s
+Ex.: * C:/prosas-master>rake db:migrate
+     * C:/prosas-master>rails s
 
 ***
 
