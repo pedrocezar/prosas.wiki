@@ -1,0 +1,1 @@
+Para startar a aplicação é só executar na linha de comando, dentro da pasta, 'rails s'.
